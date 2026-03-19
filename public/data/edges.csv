@@ -1,21 +1,84 @@
-id,source,target,relationship,confidence,visibility,notes
-e1,n16,n3,investment,high,public,Kai-Fu Lee advised Tencent early stage
-e2,n16,n4,investment,high,public,Sinovation Ventures invested in SenseTime
-e3,n19,n3,founded,confirmed,public,Pony Ma co-founded Tencent
-e4,n11,n4,research_collaboration,high,public,HKUST and SenseTime joint research lab
-e5,n12,n2,research_collaboration,medium,public,Tsinghua Shenzhen partners with Huawei on AI research
-e6,n13,n7,research_collaboration,high,public,CUHK spin-off origin of Megvii
-e7,n3,n6,investment,confirmed,public,Tencent invested in Xpeng
-e8,n3,n2,partnership,medium,public,Tencent-Huawei cloud partnership
-e9,n5,n6,competition,low,public,BYD and Xpeng compete in EV market
-e10,n1,n8,supplier,medium,public,DJI uses Royole flexible displays in prototypes
-e11,n15,n9,investment,high,public,GBA Fund backed InnoLight expansion
-e12,n15,n6,investment,medium,public,GBA Fund co-invested in Xpeng Series C
-e13,n18,n9,investment,high,private,Lucy Chen led InnoLight Series C (not public)
-e14,n18,n10,investment,medium,private,Lucy Chen board observer at Cambricon
-e15,n17,n1,advisor,confirmed,private,Tony Zhang advises DJI supply chain
-e16,n11,n10,research_collaboration,medium,public,HKUST and Cambricon chip architecture research
-e17,n14,n5,research_collaboration,high,public,Shenzhen University battery research with BYD
-e18,n12,n4,alumni,medium,public,SenseTime founders from Tsinghua network
-e19,n20,n2,advisor,confirmed,public,Robin Li on Huawei AI advisory board
-e20,n2,n10,investment,medium,public,Huawei strategic investment in Cambricon
+from_name,to_name,relationship,year,source,confidence,visibility,notes
+南山战新投,深圳生境,领投,2025-11,公开融资公告,高,public,-
+南山战新投,蓝芯算力,领投,2026-02,公开融资公告,高,public,-
+深创投,银河通用,跟投,2026-01,公开融资公告,高,public,-
+百度战投,智平方,战略投资,2026-02,公开融资公告,高,public,-
+字节跳动,自变量机器人,战略投资,2026-01,公开融资公告,高,public,-
+蚂蚁集团,首形科技,领投,2025-09,公开融资公告,高,public,陈明为蚂蚁集团前雇员
+钟鼎资本,诺因智能,投资了,2026-03,公开融资公告,高,public,-
+高瓴资本,珠海金智维,投资了,2025-12,公开融资公告,高,public,-
+国泰海通,珠海金智维,投资了,2025-12,联交所公告,高,public,-
+宁德时代,银河通用,投资了,2026-01,公开融资公告,高,public,-
+美团,自变量机器人,领投,2025-09,公开融资公告,高,public,-
+阿里云,自变量机器人,领投,2025-09,公开融资公告,高,public,-
+腾讯,拓竹科技,技术合作,2025-07,腾讯云公告,高,public,-
+中信金石,雷鸟创新,领投,2025-11,公开融资公告,高,public,-
+国调基金,芯驰科技,领投,2026-01,公开融资公告,高,public,-
+红杉中国,深势科技,领投,2026-01,公开融资公告,高,public,-
+IDG 资本,云帆加速,领投,2026-01,公开融资公告,高,public,-
+源码资本,星尘智能,领投,2025-12,公开融资公告,高,public,-
+京东科技,逐际动力,投资了,2025-08,企查查,高,public,-
+阿里资本,逐际动力,跟投,2026-02,36 氪,高,public,-
+前海深港青年梦工场基金,咸兑,投资了,2025-10,公开融资公告,高,public,-
+余杭国投,深圳生境,跟投,2025-11,公开融资公告,高,public,-
+力合科创,深圳生境,跟投,2025-11,公开融资公告,高,public,-
+锦秋基金,首形科技,跟投,2025-09,公开融资公告,高,public,-
+国家人工智能产业基金,银河通用,领投,2026-01,公开融资公告,高,public,-
+腾讯产业共赢基金,爱诗科技,投资了,2025-12,公开融资公告,高,public,-
+郭彦东,智平方,创始人,2023,36 氪,高,public,-
+李银川,诺因智能,创始人,2025,晚点 LatePost,高,public,-
+刘紫东,深圳生境,创始人,2023,深圳新闻网,高,public,-
+王磊,自变量机器人,创始人,2023,36 氪,高,public,-
+张远,银河通用,创始人,2023,财新,高,public,-
+陈明,首形科技,创始人,2024,新浪财经,高,public,-
+赵阳,蓝芯算力,创始人,2023,南山战新投公告,高,public,-
+黄涛,爱诗科技,创始人,2023,36 氪,高,public,-
+林强,咸兑,创始人,2021,企查查,高,public,-
+周明,留形科技,创始人,2022,行业报道,高,public,-
+陶冶,逐际动力,创始人,2022,官网,高,public,-
+吴波,拓竹科技,创始人,2020,企查查,高,public,-
+陈明永,雷鸟创新,创始人,2017,官网,高,public,-
+李军,元启未来,创始人,2025,行业报道,高,public,-
+郑勇,极智嘉,创始人,2015,官网,高,public,-
+杨晓东,芯驰科技,创始人,2018,官网,高,public,-
+黄允松,珠海金智维,创始人,2016,招股书,高,public,-
+张林峰,深势科技,创始人,2018,官网,高,public,-
+刘峰,云帆加速,创始人,2021,36 氪,高,public,-
+王浩,星尘智能,创始人,2022,36 氪,高,public,-
+郭彦东,微软,前雇员,-,公开报道,高,public,核心前东家已入库
+郭彦东,小鹏汽车,前雇员,-,公开报道,高,private,非核心机构，仅备注不入库
+郭彦东,OPPO,前雇员,-,公开报道,高,private,非核心机构，仅备注不入库
+李银川,华为,前雇员,-,公开报道,高,public,华为诺亚方舟实验室，核心前东家已入库
+刘紫东,孟建民建筑事务所,前雇员,-,公开报道,高,private,非核心机构，仅备注不入库
+王磊,大疆创新,前雇员,-,公开报道,高,public,核心前东家已入库
+张远,百度研究院,前雇员,-,公开报道,高,private,非核心机构，仅备注不入库
+陈明,蚂蚁集团,前雇员,-,公开报道,高,public,核心机构已入库（蚂蚁集团 N045）
+赵阳,华为,前雇员,-,公开报道,高,public,华为海思，核心前东家已入库
+黄涛,阿里巴巴达摩院,前雇员,-,公开报道,高,public,核心前东家已入库
+林强,腾讯 AI Lab,前雇员,-,公开报道,高,public,核心前东家已入库
+周明,大疆创新,前雇员,-,公开报道,高,public,核心前东家已入库
+陶冶,大疆创新,前雇员,-,公开报道,高,public,核心前东家已入库
+吴波,大疆创新,前雇员,-,公开报道,高,public,核心前东家已入库
+陈明永,步步高电子,前雇员,-,公开报道,高,private,非核心机构，仅备注不入库
+李军,微软,前雇员,-,公开报道,高,public,微软亚洲研究院，核心前东家已入库
+郑勇,Google,前雇员,-,公开报道,高,public,核心前东家已入库
+杨晓东,NVIDIA,前雇员,-,公开报道,高,public,核心前东家已入库
+黄允松,华为,前雇员,-,公开报道,高,public,华为技术，核心前东家已入库
+张林峰,北京大学,前雇员,-,公开报道,高,private,非核心机构，仅备注不入库
+刘峰,阿里云,前雇员,-,公开报道,高,public,核心机构已入库（阿里云 N054）
+王浩,商汤科技,前雇员,-,公开报道,高,public,核心前东家已入库
+郭彦东,刘紫东,校友,-,学历信息,中,public,同校（清华大学）不同院（自动化 / 建筑）
+郭彦东,杨晓东,校友,-,学历信息,中,public,同校（清华大学）不同院（自动化 / 微电子）
+刘紫东,杨晓东,校友,-,学历信息,中,public,同校（清华大学）不同院（建筑 / 微电子）
+李银川,刘峰,校友,-,学历信息,高,public,同校（上海交通大学）同院（计算机系）
+陈明,王浩,校友,-,学历信息,高,public,同校（浙江大学）同院（计算机系）
+黄涛,李军,校友,-,学历信息,高,public,同校（中国科学技术大学）同院（电子 / 计算机）
+张远,张林峰,校友,-,学历信息,中,public,同校（北京大学）不同院（计算机 / 物理）
+王磊,周明,前同事,-,前东家信息,高,public,均任职过大疆创新
+王磊,陶冶,前同事,-,前东家信息,高,public,均任职过大疆创新
+王磊,吴波,前同事,-,前东家信息,高,public,均任职过大疆创新
+周明,陶冶,前同事,-,前东家信息,高,public,均任职过大疆创新
+周明,吴波,前同事,-,前东家信息,高,public,均任职过大疆创新
+陶冶,吴波,前同事,-,前东家信息,高,public,均任职过大疆创新
+李银川,赵阳,前同事,-,前东家信息,高,public,均任职过华为
+蚂蚁集团,首形科技,原东家投资,2025-09,新浪财经,高,public,陈明（首形创始人）为蚂蚁集团前雇员

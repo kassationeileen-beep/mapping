@@ -21,7 +21,7 @@ const ForceGraph = dynamic(() => import("@/components/graph/ForceGraph"), {
 
 const DEFAULT_FILTERS: FilterState = {
   nodeTypes: ["company", "institution", "person"],
-  sectors: ["AI", "Advanced Manufacturing", "Both", "Other"],
+  sectors: [],
   relationships: [],
   confidenceLevels: ["confirmed", "high", "medium", "low"],
 };
@@ -47,9 +47,9 @@ function GraphPageInner() {
       .then(({ nodes, edges }) => {
         setNodes(nodes);
         setEdges(edges);
-        // Derive all unique relationship types for filter
         const rels = [...new Set(edges.map((e) => e.relationship))];
-        setFilters((f) => ({ ...f, relationships: rels }));
+        const secs = [...new Set(nodes.map((n) => n.sector as string).filter(Boolean))];
+        setFilters((f) => ({ ...f, relationships: rels, sectors: secs }));
       })
       .catch((e) => setError(String(e)))
       .finally(() => setLoading(false));
@@ -65,6 +65,7 @@ function GraphPageInner() {
   }, []);
 
   const allRelationships = [...new Set(edges.map((e) => e.relationship))];
+  const allSectors = [...new Set(nodes.map((n) => n.sector as string).filter(Boolean))];
 
   if (loading) {
     return (
@@ -87,6 +88,7 @@ function GraphPageInner() {
       <FilterPanel
         filters={filters}
         allRelationships={allRelationships}
+        allSectors={allSectors}
         onChange={setFilters}
       />
 

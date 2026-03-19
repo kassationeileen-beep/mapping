@@ -1,15 +1,32 @@
 import type { Sector, NodeType } from "@/types/graph";
 
-// Color by sector
-export const sectorColor: Record<Sector, string> = {
-  AI: "#3b82f6",                // blue-500
-  "Advanced Manufacturing": "#f97316", // orange-500
-  Both: "#a855f7",              // purple-500
-  Other: "#6b7280",             // gray-500
-};
+// Deterministic color palette for arbitrary sector strings
+const PALETTE = [
+  "#3b82f6", // blue
+  "#f97316", // orange
+  "#a855f7", // purple
+  "#22c55e", // green
+  "#ec4899", // pink
+  "#14b8a6", // teal
+  "#f59e0b", // amber
+  "#6366f1", // indigo
+];
+
+function hashIndex(str: string): number {
+  let h = 0;
+  for (let i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) >>> 0;
+  return h % PALETTE.length;
+}
+
+// Kept for use as a lookup object in FilterPanel (keyed lazily)
+export const sectorColor: Record<string, string> = new Proxy({} as Record<string, string>, {
+  get(_target, prop: string) {
+    return PALETTE[hashIndex(prop)];
+  },
+});
 
 export function getNodeColor(sector: Sector): string {
-  return sectorColor[sector] ?? sectorColor.Other;
+  return PALETTE[hashIndex(sector)];
 }
 
 /**

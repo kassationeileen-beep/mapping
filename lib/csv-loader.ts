@@ -17,13 +17,33 @@ export async function loadGraphData(): Promise<{
     fetchCsv<RawEdge>("/data/edges.csv"),
   ]);
 
+  const nodeTypeMap: Record<string, GraphNode["type"]> = {
+    公司: "company",
+    人物: "person",
+    机构: "institution",
+    company: "company",
+    person: "person",
+    institution: "institution",
+  };
+
   const nodes: GraphNode[] = rawNodes.map((n) => ({
     ...n,
+    type: nodeTypeMap[n.type] ?? "company",
     x: undefined,
     y: undefined,
     vx: undefined,
     vy: undefined,
   }));
+
+  const confidenceMap: Record<string, GraphEdge["confidence"]> = {
+    高: "high",
+    中: "medium",
+    低: "low",
+    confirmed: "confirmed",
+    high: "high",
+    medium: "medium",
+    low: "low",
+  };
 
   // Build lookup maps for name→id resolution
   const nameToId = new Map<string, string>();
@@ -52,7 +72,7 @@ export async function loadGraphData(): Promise<{
         source: sourceId,
         target: targetId,
         relationship: e.relationship?.trim() ?? "",
-        confidence: e.confidence ?? "medium",
+        confidence: confidenceMap[e.confidence ?? ""] ?? "medium",
         visibility: e.visibility ?? "public",
         notes: e.notes ?? "",
       } as GraphEdge;

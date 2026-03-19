@@ -1,21 +1,77 @@
-id,name,type,sector,stage,total_funding,last_funding_date,city,notes
-n1,DJI,company,Advanced Manufacturing,public,,2021-03-15,Shenzhen,World's largest drone manufacturer
-n2,Huawei,company,AI,public,,2020-06-01,Shenzhen,Global telecom and AI giant
-n3,Tencent,company,AI,public,,2021-09-10,Shenzhen,Internet and AI conglomerate
-n4,SenseTime,company,AI,late,,2023-08-20,Hong Kong,Leading AI vision company
-n5,BYD,company,Advanced Manufacturing,public,,2022-11-05,Shenzhen,EV and battery manufacturer
-n6,Xpeng,company,AI,late,,2023-05-12,Guangzhou,Smart EV maker
-n7,Megvii,company,AI,late,,2022-03-30,Beijing/GBA,Face recognition AI
-n8,Royole,company,Advanced Manufacturing,series_d,,2020-01-15,Shenzhen,Flexible display pioneer
-n9,InnoLight,company,Advanced Manufacturing,series_c,,2024-01-10,Shenzhen,Optical transceiver manufacturer
-n10,Cambricon,company,AI,public,,2023-11-22,Shanghai/GBA,AI chip designer
-n11,HKUST,institution,AI,,,2024-02-01,Hong Kong,Top research university in AI & engineering
-n12,Tsinghua Shenzhen,institution,Both,,,2023-07-15,Shenzhen,Graduate school with AI and manufacturing focus
-n13,CUHK,institution,AI,,,2023-12-01,Hong Kong,Strong AI and robotics research
-n14,Shenzhen University,institution,Advanced Manufacturing,,,2022-06-01,Shenzhen,Engineering and manufacturing research
-n15,GBA Fund,institution,Both,,,2024-03-01,Guangzhou,Government fund for GBA tech ecosystem
-n16,Kai-Fu Lee,person,AI,,,,,AI pioneer and investor; founder of Sinovation Ventures
-n17,Tony Zhang,person,Advanced Manufacturing,,,,,Serial entrepreneur in hardware manufacturing
-n18,Lucy Chen,person,Both,,,,,VC partner specializing in deep tech cross-border deals
-n19,Pony Ma,person,AI,,,,,Co-founder and CEO of Tencent
-n20,Robin Li,person,AI,,,,,Co-founder and CEO of Baidu; GBA advisory board
+id,name,name_en,type,sector,sub_sector,hq,founded,stage,total_funding,website,education,former_org,notes
+N001,智平方,AI² Robotics,公司,先进制造 / AI,具身智能 / 机器人大模型,深圳,2023,B 轮,超 10 亿元,未公开,,,深圳首个百亿具身智能独角兽，一年 12 轮融资
+N002,自变量机器人,Zibianliang Robotics,公司,先进制造 / AI,具身智能 / VLA 大模型,深圳,2023,A+++ 轮,10 亿元,未公开,,,获美团 / 阿里 / 字节三家大厂投资
+N003,银河通用,Galaxy General,公司,先进制造 / AI,具身大模型 / 工业机器人,深圳 / 北京,2023,D 轮,近 50 亿元,未公开,,,国家大基金首投具身智能，累计融资近 70 亿
+N004,诺因智能,Noin AI,公司,先进制造 / AI,生成式具身大模型,深圳,2025,天使 + 轮,数亿元,未公开,,,前华为诺亚方舟实验室首席创办
+N005,首形科技,AheadForm,公司,先进制造 / AI,具身智能 / 情绪人机交互,深圳,2024,C 轮,过亿元,未公开,,,蚂蚁集团领投，聚焦情绪基座模型
+N006,深圳生境,S-Engine,公司,AI,空间 AIGC / 室内设计,深圳,2023,Pre-A + 轮,近亿元,https://www.s-engine.com.cn,,,孟建民 / 李泽湘支持，2025-11 完成融资
+N007,蓝芯算力,BlueCore AI,公司,AI 芯片,RISC-V+AI 融合架构 CPU,深圳,2023,A 轮,1 亿元,未公开,,,南山战新投持续加注，2026-02 芯片点亮
+N008,爱诗科技,AIsphere,公司,AI,视频大模型 / 多模态生成,深圳 / 杭州,2023,C 轮,3 亿美元,https://www.aisphere.ai,,,中国 AI 视频单笔最大融资，全球用户超 1 亿
+N009,咸兑,CyweeMotion,公司,AI / 先进制造,传感器融合 / 体感捕捉,深圳,2021,B 轮,1400 万美元,https://www.cyweemotion.com,,,前海深港青年梦工场基金投资，终端装机 1.5 亿台
+N010,留形科技,Manifold Tech,公司,AI / 先进制造,3D 扫描 / 空间感知 / 数字孪生,深圳,2022,早期,未公开,未公开,,,深港合作项目，专注机器人感知
+N011,逐际动力,LimX Dynamics,公司,先进制造 / AI,人形机器人 / 具身智能,深圳,2022,B 轮,2 亿美元,https://limx.cn,,,京东 / 阿里战略投资，大疆前核心团队创立
+N012,拓竹科技,Bambu Lab,公司,先进制造 / AI,3D 打印 / AI 制造,深圳,2020,C 轮,2000 万美元 +,https://www.bambulab.com,,,前大疆团队创立，MakerWorld 接入腾讯混元
+N013,雷鸟创新,TCL RayNeo,公司,AI/AR,AI+AR 眼镜 / 智能穿戴,深圳,2017,D 轮,未公开（大额）,https://www.rayneo.com,,,AI+AR 眼镜单笔融资纪录，2025-11 完成
+N014,元启未来,Yuanqi Future,公司,AI,物理 AI/PC 自动化 Operator,深圳,2025,天使轮,1000 万美元 +,未公开,,,双芯片安全架构，聚焦终端 AI 自动化
+N015,极智嘉,Geek+,公司,先进制造 / AI,AMR 机器人 / 仓储物流 AI,深圳,2015,Pre-IPO,未公开（大额）,https://www.geekplus.com,,,港交所上市，全球仓储机器人龙头
+N016,芯驰科技,SiChips,公司,AI 芯片,车规 AI 芯片 / 边缘计算,深圳,2018,D 轮,10 亿元 +,https://www.sichips.com,,,国调基金 / 深创投领投，车规 AI 芯片龙头
+N017,珠海金智维,Kasey Wise,公司,AI,金融 AI / 流程自动化,珠海,2016,Pre-IPO,未公开,https://www.kaseywise.com,,,2025-12 冲刺港交所，高瓴 / 国泰海通投资
+N018,深势科技,DeepPotential AI,公司,AI,量子 AI / 分子模拟,深圳,2018,E 轮,20 亿元 +,https://www.deepmodeling.com,,,近半年完成 E 轮，红杉中国领投
+N019,云帆加速,CloudSail AI,公司,AI,大模型算力调度 / 边缘计算,深圳,2021,B 轮,5 亿元,未公开,,,2026-01 完成 B 轮，IDG 资本领投
+N020,星尘智能,Stardust AI,公司,AI / 先进制造,工业视觉 AI / 缺陷检测,深圳,2022,A 轮,2 亿元,未公开,,,2025-12 完成 A 轮，源码资本领投
+N021,郭彦东,-,人物,-,-,-,-,-,-,-,清华大学自动化系博士,微软、小鹏汽车、OPPO,智平方创始人，前微软 / 小鹏 / OPPO 首席科学家
+N022,李银川,-,人物,-,-,-,-,-,-,-,上海交通大学计算机系博士,华为诺亚方舟实验室,诺因智能创始人，前华为诺亚方舟实验室首席研究员
+N023,刘紫东,-,人物,-,-,-,-,-,-,-,清华大学建筑学院硕士,孟建民建筑事务所,深圳生境创始人 / CEO，空间 AI 设计领军者
+N024,王磊,-,人物,-,-,-,-,-,-,-,哈尔滨工业大学机器人研究所博士,大疆创新,自变量机器人创始人，前大疆机器人事业部负责人
+N025,张远,-,人物,-,-,-,-,-,-,-,北京大学计算机系博士,百度研究院,银河通用创始人，前百度研究院副院长
+N026,陈明,-,人物,-,-,-,-,-,-,-,浙江大学计算机系硕士,蚂蚁集团,首形科技创始人，前蚂蚁集团 AI 实验室负责人
+N027,赵阳,-,人物,-,-,-,-,-,-,-,复旦大学微电子系博士,华为海思,蓝芯算力创始人，前华为海思芯片架构师
+N028,黄涛,-,人物,-,-,-,-,-,-,-,中国科学技术大学电子工程系博士,阿里巴巴达摩院,爱诗科技创始人，前阿里达摩院视频 AI 负责人
+N029,林强,-,人物,-,-,-,-,-,-,-,香港科技大学电子与计算机工程系博士,腾讯 AI Lab,咸兑创始人，前腾讯 AI Lab 传感器专家
+N030,周明,-,人物,-,-,-,-,-,-,-,香港中文大学电子工程系硕士,大疆创新,留形科技创始人，前大疆 3D 感知工程师
+N031,陶冶,-,人物,-,-,-,-,-,-,-,华南理工大学机械工程系硕士,大疆创新,逐际动力创始人，前大疆核心工程师
+N032,吴波,-,人物,-,-,-,-,-,-,-,西北工业大学航空航天系硕士,大疆创新,拓竹科技创始人，前大疆消费级无人机事业部负责人
+N033,陈明永,-,人物,-,-,-,-,-,-,-,中山大学电子系本科,步步高电子,雷鸟创新创始人，OPPO 创始人
+N034,李军,-,人物,-,-,-,-,-,-,-,中国科学技术大学计算机系博士,微软亚洲研究院,元启未来创始人，前微软亚洲研究院研究员
+N035,郑勇,-,人物,-,-,-,-,-,-,-,卡内基梅隆大学机器人系硕士,Google,极智嘉创始人，前谷歌工程师
+N036,杨晓东,-,人物,-,-,-,-,-,-,-,清华大学微电子系博士,NVIDIA,芯驰科技创始人，前英伟达高级工程师
+N037,黄允松,-,人物,-,-,-,-,-,-,-,华中科技大学计算机系硕士,华为技术,珠海金智维创始人，前华为技术专家
+N038,张林峰,-,人物,-,-,-,-,-,-,-,北京大学物理系博士,北京大学,深势科技创始人，前北大量子计算研究员
+N039,刘峰,-,人物,-,-,-,-,-,-,-,上海交通大学计算机系硕士,阿里云,云帆加速创始人，前阿里云算力架构师
+N040,王浩,-,人物,-,-,-,-,-,-,-,浙江大学计算机系博士,商汤科技,星尘智能创始人，前商汤科技工业视觉负责人
+N041,南山战新投,Nanshan Strategic Investment,机构,政府引导基金 / 硬科技,产业投资,深圳,2021,成熟,未公开,未公开,,,深圳南山核心硬科技投资平台
+N042,深创投,Shenzhen Venture Capital,机构,风险投资,硬科技 / AI / 先进制造,深圳,1999,成熟,未公开,https://www.szvc.com.cn,,,国家级创投机构，重仓大湾区 AI
+N043,百度战投,Baidu Ventures,机构,战略投资,AI / 硬科技,北京,2016,成熟,未公开,未公开,,,百度旗下战略投资平台
+N044,字节跳动,ByteDance,机构,战略投资,AI / 科技,北京 / 香港,2012,成熟,未公开,https://www.bytedance.com,,,自变量机器人投资方
+N045,蚂蚁集团,Ant Group,机构,战略投资,AI / 金融科技,杭州 / 香港,2004,成熟,未公开,https://www.antgroup.com,,,首形科技 C 轮领投方
+N046,钟鼎资本,CDH Investments,机构,风险投资,硬科技 / AI,上海,2010,成熟,未公开,https://www.cdhfund.com,,,诺因智能天使 + 轮投资方
+N047,高瓴资本,Hillhouse Capital,机构,风险投资,AI / 先进制造,北京 / 香港,2005,成熟,未公开,https://www.hillhousecap.com,,,珠海金智维核心投资方
+N048,国泰海通,Guotai Haitong,机构,投行 / 投资,IPO 保荐 / 战略投资,上海 / 香港,1998,成熟,未公开,https://www.gtja.com,,,珠海金智维保荐 + 投资方
+N049,宁德时代,CATL,机构,产业投资,AI / 新能源,宁德 / 深圳,2011,上市,未公开,https://www.catl.com,,,银河通用产业投资方 + 合作方
+N050,中国中车,CRRC,机构,产业投资,先进制造 / AI,北京 / 深圳,2015,上市,未公开,https://www.crrcgc.cc,,,智平方产业合作方
+N051,清华大学,Tsinghua University,机构,科研 / 产学研,AI / 先进制造,北京,1911,成熟,-,https://www.tsinghua.edu.cn,,,深圳生境合作研发机构
+N052,南方科技大学,Southern University of Science and Technology,机构,科研 / 产学研,AI / 先进制造,深圳,2011,成熟,-,https://www.sustech.edu.cn,,,深圳生境合作研发机构
+N053,美团,Meituan,机构,战略投资,AI / 本地生活,北京 / 香港,2010,上市,未公开,https://www.meituan.com,,,自变量机器人 A 轮领投方
+N054,阿里云,Alibaba Cloud,机构,战略投资,AI / 云计算,杭州 / 香港,2009,成熟,未公开,https://www.aliyun.com,,,自变量机器人 A + 轮领投方
+N055,腾讯,Tencent,机构,战略投资 / 技术合作,AI / 云计算,深圳 / 香港,1998,上市,未公开,https://www.tencent.com,,,拓竹科技技术合作方
+N056,中信金石,CITIC Jinshi,机构,风险投资,AI/AR,北京 / 深圳,2014,成熟,未公开,未公开,,,雷鸟创新 D 轮领投方
+N057,国调基金,National Adjustment Fund,机构,政府引导基金,AI 芯片 / 先进制造,北京 / 深圳,2016,成熟,未公开,未公开,,,芯驰科技 D 轮领投方
+N058,红杉中国,Sequoia China,机构,风险投资,AI / 硬科技,北京 / 香港,2005,成熟,未公开,https://www.sequoiacap.com,,,深势科技 E 轮领投方
+N059,IDG 资本,IDG Capital,机构,风险投资,AI / 算力,北京 / 香港,1992,成熟,未公开,https://www.idgcapital.com,,,云帆加速 B 轮领投方
+N060,源码资本,Source Code Capital,机构,风险投资,AI / 工业视觉,北京 / 深圳,2014,成熟,未公开,https://www.sourcecodecap.com,,,星尘智能 A 轮领投方
+N061,京东科技,JD Tech,机构,战略投资,AI / 先进制造,北京 / 深圳,2017,成熟,未公开,未公开,,,逐际动力 B 轮投资方
+N062,阿里资本,Alibaba Capital,机构,战略投资,AI / 先进制造,香港,2008,成熟,未公开,未公开,,,逐际动力 B 轮跟投方
+N063,前海深港青年梦工场基金,Qianhai HK-Shenzhen Youth Dream Fund,机构,政府引导基金,深港合作 / AI,深圳,2014,成熟,未公开,未公开,,,咸兑 B 轮投资方
+N064,余杭国投,Yuhang State Investment,机构,政府引导基金,AI / 硬科技,杭州,2003,成熟,未公开,未公开,,,深圳生境 Pre-A + 轮跟投方
+N065,力合科创,Leaguer Sci-Tech,机构,风险投资,AI / 产学研,深圳,1999,成熟,未公开,https://www.leaguer.com.cn,,,深圳生境 Pre-A + 轮跟投方
+N066,锦秋基金,Jinqiu Fund,机构,风险投资,AI / 人机交互,上海,2018,成熟,未公开,未公开,,,首形科技 C 轮跟投方
+N067,国家人工智能产业基金,National AI Industry Fund,机构,政府引导基金,AI / 先进制造,北京 / 深圳,2020,成熟,未公开,未公开,,,银河通用 D 轮领投方
+N068,腾讯产业共赢基金,Tencent Industrial Win-Win Fund,机构,战略投资,AI / 先进制造,深圳,2011,成熟,未公开,未公开,,,爱诗科技 C 轮投资方
+N069,大疆创新,DJI Innovation,机构,先进制造 / AI,无人机 / 机器人,深圳,2006,成熟,未公开,https://www.dji.com,,,大湾区硬科技龙头，多人前东家
+N070,华为,Huawei,机构,科技 / AI / 芯片,通信 / 消费电子 / AI 芯片,深圳,1987,上市,未公开,https://www.huawei.com,,,华为系人才核心输出方
+N071,微软,Microsoft,机构,科技 / AI,软件 / 云计算 / AI,美国 / 北京,1975,上市,未公开,https://www.microsoft.com,,,郭彦东 / 李军前东家
+N072,Google,Google,机构,科技 / AI,搜索引擎 / 云计算 / AI,美国 / 北京,1998,上市,未公开,https://www.google.com,,,郑勇前东家
+N073,NVIDIA,NVIDIA,机构,科技 / AI 芯片,GPU/AI 芯片 / 算力,美国 / 上海,1993,上市,未公开,https://www.nvidia.com,,,杨晓东前东家
+N074,商汤科技,SenseTime,机构,AI,计算机视觉 / 工业 AI,北京 / 深圳,2014,上市,未公开,https://www.sensetime.com,,,王浩前东家
+N075,阿里巴巴达摩院,Alibaba DAMO Academy,机构,AI / 科研,基础 AI 研究 / 多模态,杭州 / 深圳,2017,成熟,未公开,https://damo.alibaba.com,,,黄涛前东家
+N076,腾讯 AI Lab,Tencent AI Lab,机构,AI / 科研,基础 AI 研究 / 传感器,深圳 / 香港,2016,成熟,未公开,未公开,,,林强前东家

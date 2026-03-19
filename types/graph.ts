@@ -1,7 +1,7 @@
 import type { SimulationNodeDatum, SimulationLinkDatum } from "d3";
 
 export type NodeType = "company" | "institution" | "person";
-export type Sector = "AI" | "Advanced Manufacturing" | "Both" | "Other";
+export type Sector = string;
 export type Visibility = "public" | "private";
 export type Confidence = "confirmed" | "high" | "medium" | "low";
 

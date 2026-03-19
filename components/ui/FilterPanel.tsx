@@ -6,6 +6,7 @@ import { sectorColor } from "@/lib/graph-utils";
 interface Props {
   filters: FilterState;
   allRelationships: string[];
+  allSectors: Sector[];
   onChange: (next: FilterState) => void;
 }
 
@@ -14,7 +15,6 @@ function toggle<T>(arr: T[], val: T): T[] {
 }
 
 const NODE_TYPES: NodeType[] = ["company", "institution", "person"];
-const SECTORS: Sector[] = ["AI", "Advanced Manufacturing", "Both", "Other"];
 const CONFIDENCE_LEVELS: Confidence[] = ["confirmed", "high", "medium", "low"];
 
 const nodeTypeIcon: Record<NodeType, string> = {
@@ -30,7 +30,7 @@ const confidenceColor: Record<Confidence, string> = {
   low: "#ef4444",
 };
 
-export default function FilterPanel({ filters, allRelationships, onChange }: Props) {
+export default function FilterPanel({ filters, allRelationships, allSectors, onChange }: Props) {
   return (
     <aside className="w-64 bg-slate-900 border-r border-slate-700 flex flex-col overflow-y-auto p-4 gap-6 text-sm text-slate-200 shrink-0">
       <h2 className="text-base font-semibold text-white tracking-wide">Filters</h2>
@@ -58,7 +58,7 @@ export default function FilterPanel({ filters, allRelationships, onChange }: Pro
       <section>
         <p className="text-xs font-medium text-slate-400 uppercase mb-2">Sector</p>
         <div className="flex flex-col gap-1">
-          {SECTORS.map((s) => (
+          {allSectors.map((s) => (
             <label key={s} className="flex items-center gap-2 cursor-pointer hover:text-white transition-colors">
               <input
                 type="checkbox"
