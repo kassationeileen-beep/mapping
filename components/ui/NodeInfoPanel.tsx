@@ -1,5 +1,6 @@
 "use client";
 
+import React from "react";
 import type { GraphNode, GraphEdge } from "@/types/graph";
 import { getNodeColor } from "@/lib/graph-utils";
 
@@ -47,10 +48,10 @@ export default function NodeInfoPanel({ node, edges, allNodes, onClose }: Props)
           ["Last Funded", node.last_funding_date || "—"],
           ["City", node.city || "—"],
         ].map(([label, value]) => (
-          <>
-            <dt key={`dt-${label}`} className="text-slate-400 font-medium">{label}</dt>
-            <dd key={`dd-${label}`} className="text-slate-200 capitalize">{value}</dd>
-          </>
+          <React.Fragment key={label}>
+            <dt className="text-slate-400 font-medium">{label}</dt>
+            <dd className="text-slate-200 capitalize">{value}</dd>
+          </React.Fragment>
         ))}
       </dl>
 

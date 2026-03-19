@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useCallback, useState } from "react";
+import { useEffect, useRef, useCallback, useState, useMemo } from "react";
 import * as d3 from "d3";
 import type { GraphNode, GraphEdge, FilterState } from "@/types/graph";
 import {
@@ -47,22 +47,28 @@ export default function ForceGraph({
     return () => ro.disconnect();
   }, []);
 
-  // Derive filtered sets
-  const filteredNodes = nodes.filter(
-    (n) =>
-      filters.nodeTypes.includes(n.type) && filters.sectors.includes(n.sector)
+  // Derive filtered sets — memoized so buildGraph callback is stable across unrelated re-renders
+  const filteredNodes = useMemo(
+    () =>
+      nodes.filter(
+        (n) =>
+          filters.nodeTypes.includes(n.type) && filters.sectors.includes(n.sector)
+      ),
+    [nodes, filters.nodeTypes, filters.sectors]
   );
-  const filteredNodeIds = new Set(filteredNodes.map((n) => n.id));
 
-  const filteredEdges = edges.filter((e) => {
-    const srcId = typeof e.source === "string" ? e.source : (e.source as GraphNode).id;
-    const tgtId = typeof e.target === "string" ? e.target : (e.target as GraphNode).id;
-    if (!filteredNodeIds.has(srcId) || !filteredNodeIds.has(tgtId)) return false;
-    if (e.visibility === "private" && !showPrivate) return false;
-    if (!filters.relationships.includes(e.relationship)) return false;
-    if (!filters.confidenceLevels.includes(e.confidence)) return false;
-    return true;
-  });
+  const filteredEdges = useMemo(() => {
+    const filteredNodeIds = new Set(filteredNodes.map((n) => n.id));
+    return edges.filter((e) => {
+      const srcId = typeof e.source === "string" ? e.source : (e.source as GraphNode).id;
+      const tgtId = typeof e.target === "string" ? e.target : (e.target as GraphNode).id;
+      if (!filteredNodeIds.has(srcId) || !filteredNodeIds.has(tgtId)) return false;
+      if (e.visibility === "private" && !showPrivate) return false;
+      if (!filters.relationships.includes(e.relationship)) return false;
+      if (!filters.confidenceLevels.includes(e.confidence)) return false;
+      return true;
+    });
+  }, [filteredNodes, edges, showPrivate, filters.relationships, filters.confidenceLevels]);
 
   const buildGraph = useCallback((w: number, h: number) => {
     const svg = d3.select(svgRef.current!);
