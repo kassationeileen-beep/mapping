@@ -1,0 +1,21 @@
+id,name,type,sector,stage,total_funding,last_funding_date,city,notes
+n1,DJI,company,Advanced Manufacturing,public,,2021-03-15,Shenzhen,World's largest drone manufacturer
+n2,Huawei,company,AI,public,,2020-06-01,Shenzhen,Global telecom and AI giant
+n3,Tencent,company,AI,public,,2021-09-10,Shenzhen,Internet and AI conglomerate
+n4,SenseTime,company,AI,late,,2023-08-20,Hong Kong,Leading AI vision company
+n5,BYD,company,Advanced Manufacturing,public,,2022-11-05,Shenzhen,EV and battery manufacturer
+n6,Xpeng,company,AI,late,,2023-05-12,Guangzhou,Smart EV maker
+n7,Megvii,company,AI,late,,2022-03-30,Beijing/GBA,Face recognition AI
+n8,Royole,company,Advanced Manufacturing,series_d,,2020-01-15,Shenzhen,Flexible display pioneer
+n9,InnoLight,company,Advanced Manufacturing,series_c,,2024-01-10,Shenzhen,Optical transceiver manufacturer
+n10,Cambricon,company,AI,public,,2023-11-22,Shanghai/GBA,AI chip designer
+n11,HKUST,institution,AI,,,2024-02-01,Hong Kong,Top research university in AI & engineering
+n12,Tsinghua Shenzhen,institution,Both,,,2023-07-15,Shenzhen,Graduate school with AI and manufacturing focus
+n13,CUHK,institution,AI,,,2023-12-01,Hong Kong,Strong AI and robotics research
+n14,Shenzhen University,institution,Advanced Manufacturing,,,2022-06-01,Shenzhen,Engineering and manufacturing research
+n15,GBA Fund,institution,Both,,,2024-03-01,Guangzhou,Government fund for GBA tech ecosystem
+n16,Kai-Fu Lee,person,AI,,,,,AI pioneer and investor; founder of Sinovation Ventures
+n17,Tony Zhang,person,Advanced Manufacturing,,,,,Serial entrepreneur in hardware manufacturing
+n18,Lucy Chen,person,Both,,,,,VC partner specializing in deep tech cross-border deals
+n19,Pony Ma,person,AI,,,,,Co-founder and CEO of Tencent
+n20,Robin Li,person,AI,,,,,Co-founder and CEO of Baidu; GBA advisory board

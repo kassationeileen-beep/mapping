@@ -1,0 +1,21 @@
+id,source,target,relationship,confidence,visibility,notes
+e1,n16,n3,investment,high,public,Kai-Fu Lee advised Tencent early stage
+e2,n16,n4,investment,high,public,Sinovation Ventures invested in SenseTime
+e3,n19,n3,founded,confirmed,public,Pony Ma co-founded Tencent
+e4,n11,n4,research_collaboration,high,public,HKUST and SenseTime joint research lab
+e5,n12,n2,research_collaboration,medium,public,Tsinghua Shenzhen partners with Huawei on AI research
+e6,n13,n7,research_collaboration,high,public,CUHK spin-off origin of Megvii
+e7,n3,n6,investment,confirmed,public,Tencent invested in Xpeng
+e8,n3,n2,partnership,medium,public,Tencent-Huawei cloud partnership
+e9,n5,n6,competition,low,public,BYD and Xpeng compete in EV market
+e10,n1,n8,supplier,medium,public,DJI uses Royole flexible displays in prototypes
+e11,n15,n9,investment,high,public,GBA Fund backed InnoLight expansion
+e12,n15,n6,investment,medium,public,GBA Fund co-invested in Xpeng Series C
+e13,n18,n9,investment,high,private,Lucy Chen led InnoLight Series C (not public)
+e14,n18,n10,investment,medium,private,Lucy Chen board observer at Cambricon
+e15,n17,n1,advisor,confirmed,private,Tony Zhang advises DJI supply chain
+e16,n11,n10,research_collaboration,medium,public,HKUST and Cambricon chip architecture research
+e17,n14,n5,research_collaboration,high,public,Shenzhen University battery research with BYD
+e18,n12,n4,alumni,medium,public,SenseTime founders from Tsinghua network
+e19,n20,n2,advisor,confirmed,public,Robin Li on Huawei AI advisory board
+e20,n2,n10,investment,medium,public,Huawei strategic investment in Cambricon
