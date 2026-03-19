@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useCallback } from "react";
+import { useEffect, useRef, useCallback, useState } from "react";
 import * as d3 from "d3";
 import type { GraphNode, GraphEdge, FilterState } from "@/types/graph";
 import {
@@ -30,6 +30,22 @@ export default function ForceGraph({
 }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
   const simulationRef = useRef<d3.Simulation<GraphNode, GraphEdge> | null>(null);
+  const [svgSize, setSvgSize] = useState<{ w: number; h: number } | null>(null);
+
+  // Wait for SVG to have real dimensions before building
+  useEffect(() => {
+    const el = svgRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => {
+      const w = el.clientWidth;
+      const h = el.clientHeight;
+      if (w > 0 && h > 0) {
+        setSvgSize({ w, h });
+      }
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
 
   // Derive filtered sets
   const filteredNodes = nodes.filter(
@@ -48,12 +64,12 @@ export default function ForceGraph({
     return true;
   });
 
-  const buildGraph = useCallback(() => {
+  const buildGraph = useCallback((w: number, h: number) => {
     const svg = d3.select(svgRef.current!);
     svg.selectAll("*").remove();
 
-    const width = svgRef.current!.clientWidth || 900;
-    const height = svgRef.current!.clientHeight || 680;
+    const width = w;
+    const height = h;
 
     // Defs for glow filters and arrow markers
     const defs = svg.append("defs");
@@ -264,11 +280,12 @@ export default function ForceGraph({
   }, [filteredNodes, filteredEdges, showPrivate]);
 
   useEffect(() => {
-    buildGraph();
+    if (!svgSize) return;
+    buildGraph(svgSize.w, svgSize.h);
     return () => {
       simulationRef.current?.stop();
     };
-  }, [buildGraph]);
+  }, [buildGraph, svgSize]);
 
   return (
     <svg
