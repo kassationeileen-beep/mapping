@@ -15,21 +15,31 @@ export interface RawNode {
   last_funding_date: string;
   city: string;
   notes: string;
+  // allow extra columns from the real CSV without breaking the type
+  [key: string]: string;
 }
 
+/** Raw edge row — id is optional (auto-generated if absent) */
 export interface RawEdge {
-  id: string;
-  source: string;
-  target: string;
+  id?: string;
+  // ID-based refs (old format)
+  source?: string;
+  target?: string;
+  // Name-based refs (new format)
+  from_name?: string;
+  to_name?: string;
   relationship: string;
+  year?: string;
   confidence: Confidence;
   visibility: Visibility;
   notes: string;
+  [key: string]: string | undefined;
 }
 
 export interface GraphNode extends SimulationNodeDatum {
   id: string;
   name: string;
+  english_name?: string;
   type: NodeType;
   sector: Sector;
   stage: string;
@@ -37,6 +47,7 @@ export interface GraphNode extends SimulationNodeDatum {
   last_funding_date: string;
   city: string;
   notes: string;
+  [key: string]: unknown;
 }
 
 export interface GraphEdge extends SimulationLinkDatum<GraphNode> {

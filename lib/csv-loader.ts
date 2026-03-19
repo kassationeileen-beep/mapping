@@ -25,7 +25,39 @@ export async function loadGraphData(): Promise<{
     vy: undefined,
   }));
 
-  const edges: GraphEdge[] = rawEdges.map((e) => ({ ...e }));
+  // Build lookup maps for name→id resolution
+  const nameToId = new Map<string, string>();
+  for (const n of nodes) {
+    nameToId.set(n.name.trim(), n.id);
+    // also index english_name if present
+    if (n.english_name) nameToId.set(n.english_name.trim(), n.id);
+  }
+
+  const edges: GraphEdge[] = rawEdges
+    .map((e, i) => {
+      // Auto-generate id if missing
+      const id = e.id?.trim() || `E${String(i + 1).padStart(3, "0")}`;
+
+      // Resolve source/target — prefer from_name/to_name, fall back to source/target
+      const srcName = (e.from_name ?? e.source ?? "").trim();
+      const tgtName = (e.to_name ?? e.target ?? "").trim();
+
+      const sourceId = nameToId.get(srcName) ?? srcName;
+      const targetId = nameToId.get(tgtName) ?? tgtName;
+
+      if (!sourceId || !targetId) return null;
+
+      return {
+        id,
+        source: sourceId,
+        target: targetId,
+        relationship: e.relationship?.trim() ?? "",
+        confidence: e.confidence ?? "medium",
+        visibility: e.visibility ?? "public",
+        notes: e.notes ?? "",
+      } as GraphEdge;
+    })
+    .filter((e): e is GraphEdge => e !== null);
 
   return { nodes, edges };
 }
