@@ -26,14 +26,24 @@ export async function loadGraphData(): Promise<{
     institution: "institution",
   };
 
-  const nodes: GraphNode[] = rawNodes.map((n) => ({
-    ...n,
-    type: nodeTypeMap[n.type] ?? "company",
-    x: undefined,
-    y: undefined,
-    vx: undefined,
-    vy: undefined,
-  }));
+  const nodes: GraphNode[] = rawNodes.map((n) => {
+    // Split "先进制造 / AI" → ["先进制造", "AI"]. Use " / " (with spaces) so
+    // slash-only tags like "AI/AR" are kept intact. Ignore "-" placeholder.
+    const raw = n.sector?.trim() ?? "";
+    const sectors = raw === "-" || raw === ""
+      ? []
+      : raw.split(" / ").map((s) => s.trim()).filter(Boolean);
+
+    return {
+      ...n,
+      type: nodeTypeMap[n.type] ?? "company",
+      sectors,
+      x: undefined,
+      y: undefined,
+      vx: undefined,
+      vy: undefined,
+    };
+  });
 
   const confidenceMap: Record<string, GraphEdge["confidence"]> = {
     高: "high",

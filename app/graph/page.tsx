@@ -48,7 +48,7 @@ function GraphPageInner() {
         setNodes(nodes);
         setEdges(edges);
         const rels = [...new Set(edges.map((e) => e.relationship))];
-        const secs = [...new Set(nodes.map((n) => n.sector as string).filter(Boolean))];
+        const secs = [...new Set(nodes.flatMap((n) => n.sectors))].sort();
         setFilters((f) => ({ ...f, relationships: rels, sectors: secs }));
       })
       .catch((e) => setError(String(e)))
@@ -65,7 +65,7 @@ function GraphPageInner() {
   }, []);
 
   const allRelationships = [...new Set(edges.map((e) => e.relationship))];
-  const allSectors = [...new Set(nodes.map((n) => n.sector as string).filter(Boolean))];
+  const allSectors = [...new Set(nodes.flatMap((n) => n.sectors))].sort();
 
   if (loading) {
     return (

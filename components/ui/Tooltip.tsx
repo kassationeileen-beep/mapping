@@ -15,7 +15,7 @@ export default function Tooltip({ node, x, y, containerWidth }: Props) {
   const left = x + 16 + TOOLTIP_W > containerWidth ? x - TOOLTIP_W - 8 : x + 16;
   const top = y + 10;
 
-  const color = getNodeColor(node.sector);
+  const color = getNodeColor(node.sectors[0] ?? "");
 
   return (
     <div
@@ -29,11 +29,23 @@ export default function Tooltip({ node, x, y, containerWidth }: Props) {
         />
         <span className="font-semibold text-white text-sm truncate">{node.name}</span>
       </div>
+      {node.sectors.length > 0 && (
+        <div className="flex flex-wrap gap-1 mb-2">
+          {node.sectors.map((s) => (
+            <span
+              key={s}
+              className="px-1.5 py-0.5 rounded-full text-[10px] font-medium text-white"
+              style={{ background: getNodeColor(s) + "99" }}
+            >
+              {s}
+            </span>
+          ))}
+        </div>
+      )}
       <table className="w-full border-collapse">
         <tbody>
           {[
             ["Type", node.type],
-            ["Sector", node.sector],
             ["Stage", node.stage || "—"],
             ["Total Funding", node.total_funding || "—"],
             ["Last Funded", node.last_funding_date || "—"],

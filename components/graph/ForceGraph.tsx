@@ -52,7 +52,8 @@ export default function ForceGraph({
     () =>
       nodes.filter(
         (n) =>
-          filters.nodeTypes.includes(n.type) && filters.sectors.includes(n.sector)
+          filters.nodeTypes.includes(n.type) &&
+        (filters.sectors.length === 0 || n.sectors.some((s) => filters.sectors.includes(s)))
       ),
     [nodes, filters.nodeTypes, filters.sectors]
   );
@@ -181,7 +182,7 @@ export default function ForceGraph({
       const el = d3.select(this);
       const r = nodeRadius(d.type);
       const { opacity, glowRadius } = getFundingStyle(d.last_funding_date);
-      const color = getNodeColor(d.sector);
+      const color = getNodeColor(d.sectors[0] ?? "");
       const glowFilter = glowRadius > 12 ? "url(#glow-high)" : glowRadius > 5 ? "url(#glow-med)" : glowRadius > 0 ? "url(#glow-low)" : null;
 
       const attrs = { fill: color, stroke: "#1e293b", "stroke-width": 1.5, opacity };

@@ -42,7 +42,6 @@ export default function NodeInfoPanel({ node, edges, allNodes, onClose }: Props)
       <dl className="grid grid-cols-2 gap-x-2 gap-y-1 mb-4 text-xs">
         {[
           ["Type", node.type],
-          ["Sector", node.sector],
           ["Stage", node.stage || "—"],
           ["Funding", node.total_funding || "—"],
           ["Last Funded", node.last_funding_date || "—"],
@@ -54,6 +53,23 @@ export default function NodeInfoPanel({ node, edges, allNodes, onClose }: Props)
           </React.Fragment>
         ))}
       </dl>
+
+      {node.sectors.length > 0 && (
+        <div className="mb-4">
+          <p className="text-xs font-medium text-slate-400 mb-1.5">Sectors</p>
+          <div className="flex flex-wrap gap-1">
+            {node.sectors.map((s) => (
+              <span
+                key={s}
+                className="px-2 py-0.5 rounded-full text-xs font-medium text-white"
+                style={{ background: getNodeColor(s) + "99" }}
+              >
+                {s}
+              </span>
+            ))}
+          </div>
+        </div>
+      )}
 
       {node.notes && (
         <p className="text-xs text-slate-400 mb-4 leading-relaxed border-t border-slate-700 pt-3">{node.notes}</p>

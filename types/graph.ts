@@ -9,7 +9,7 @@ export interface RawNode {
   id: string;
   name: string;
   type: NodeType;
-  sector: Sector;
+  sector: string; // raw CSV string, e.g. "先进制造 / AI" — parsed into sectors[] by the loader
   stage: string;
   total_funding: string;
   last_funding_date: string;
@@ -41,7 +41,7 @@ export interface GraphNode extends SimulationNodeDatum {
   name: string;
   english_name?: string;
   type: NodeType;
-  sector: Sector;
+  sectors: string[]; // parsed from CSV "sector" column, split on " / "
   stage: string;
   total_funding: string;
   last_funding_date: string;
